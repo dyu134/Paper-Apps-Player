@@ -4,6 +4,12 @@
 	(generator_version "10.0")
 	(uuid "a18450f7-273b-4f87-b374-bac8e8e741f5")
 	(paper "A4")
+	(title_block
+		(title "Button Array")
+		(date "2026-12-21")
+		(rev "2")
+		(company "yotsuki134")
+	)
 	(lib_symbols
 		(symbol "Device:R_Small"
 			(pin_numbers
@@ -1088,8 +1094,8 @@
 		(uuid "ff18fc66-b551-4578-9093-30d1d4f6fb18")
 	)
 	(no_connect
-		(at 67.31 68.58)
-		(uuid "ccfc845c-5aac-4ac0-85e1-10e5680dd841")
+		(at 67.31 86.36)
+		(uuid "a3336b96-6afd-48db-8078-8bafe847c6b5")
 	)
 	(wire
 		(pts
@@ -1120,6 +1126,16 @@
 			(type default)
 		)
 		(uuid "09b88aaa-1976-4161-8f0e-db2baee227ee")
+	)
+	(wire
+		(pts
+			(xy 67.31 68.58) (xy 69.85 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b0752d6-6933-4156-8d71-90240708dc87")
 	)
 	(wire
 		(pts
@@ -1743,16 +1759,6 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 86.36) (xy 69.85 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd45fb80-7414-41de-94ad-a9a22564dd55")
-	)
-	(wire
-		(pts
 			(xy 40.64 68.58) (xy 41.91 68.58)
 		)
 		(stroke
@@ -1862,16 +1868,6 @@
 		(uuid "5322231e-5174-4ec0-a084-555ce05eef34")
 	)
 	(label "A"
-		(at 69.85 86.36 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "875fcb8b-8ce5-423c-92bd-549727eac2e3")
-	)
-	(label "A"
 		(at 158.75 27.94 0)
 		(effects
 			(font
@@ -1920,6 +1916,16 @@
 			(justify right bottom)
 		)
 		(uuid "db7f9ed2-815b-465a-b129-a738007bcf73")
+	)
+	(label "A"
+		(at 69.85 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f81d3f8e-4012-4ba5-ab05-78b6c53aa928")
 	)
 	(label "B"
 		(at 158.75 53.34 0)

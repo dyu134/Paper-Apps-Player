@@ -4,6 +4,12 @@
 	(generator_version "10.0")
 	(uuid "7488ede1-6098-43dc-a887-11ef9f62e566")
 	(paper "A4")
+	(title_block
+		(title "Paper Apps Player")
+		(date "2026-12-21")
+		(rev "2")
+		(company "yotsuki134")
+	)
 	(lib_symbols
 		(symbol "Analog_Switch:MAX40200AUK"
 			(exclude_from_sim no)
@@ -4440,6 +4446,257 @@
 						)
 					)
 					(number "MP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Jumper:SolderJumper_3_Bridged12"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at -2.54 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_3_Bridged12"
+				(at 0 2.794 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Solder Jumper SPDT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Bridged12*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_3_Bridged12_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 1.016) (xy -1.016 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.016 0.508)
+					(end -0.508 -0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start -1.016 -1.016)
+					(mid -2.0276 0)
+					(end -1.016 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -0.508 1.016)
+					(end 0.508 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.016 1.016)
+					(mid 2.0276 0)
+					(end 1.016 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 1.016) (xy 1.016 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_3_Bridged12_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -9336,6 +9593,10 @@
 		(uuid "48373191-7a44-4e27-95d7-90dd9494158e")
 	)
 	(no_connect
+		(at 176.53 128.27)
+		(uuid "66850e45-3a47-465f-91b6-eaa89c4f2c4a")
+	)
+	(no_connect
 		(at 208.28 92.71)
 		(uuid "681960f2-f1f7-4e29-9f56-72d9c31c43fe")
 	)
@@ -9374,10 +9635,6 @@
 	(no_connect
 		(at 111.76 29.21)
 		(uuid "c4e15830-2821-4538-8440-ddca97fb9de5")
-	)
-	(no_connect
-		(at 176.53 123.19)
-		(uuid "df2a269c-05f5-49f9-99d4-5be3a7540a5c")
 	)
 	(no_connect
 		(at 203.2 74.93)
@@ -9915,6 +10172,16 @@
 	)
 	(wire
 		(pts
+			(xy 219.71 35.56) (xy 223.52 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c6efcf2-8418-41a1-88eb-5dcf6b979426")
+	)
+	(wire
+		(pts
 			(xy 106.68 72.39) (xy 106.68 71.12)
 		)
 		(stroke
@@ -10125,6 +10392,16 @@
 	)
 	(wire
 		(pts
+			(xy 228.6 41.91) (xy 228.6 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ad118d0-076b-4bea-9812-aaead66845b0")
+	)
+	(wire
+		(pts
 			(xy 113.03 124.46) (xy 113.03 127)
 		)
 		(stroke
@@ -10322,6 +10599,16 @@
 			(type default)
 		)
 		(uuid "484b42ec-bd95-4918-a6d2-03ac563d2382")
+	)
+	(wire
+		(pts
+			(xy 179.07 123.19) (xy 176.53 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4961c47c-a2c1-482a-9bac-aaa089dde878")
 	)
 	(wire
 		(pts
@@ -10725,16 +11012,6 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 128.27) (xy 176.53 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "67140575-8ea3-478e-8736-36db5f10d132")
-	)
-	(wire
-		(pts
 			(xy 233.68 138.43) (xy 231.14 138.43)
 		)
 		(stroke
@@ -10825,7 +11102,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 40.64) (xy 165.1 40.64)
+			(xy 153.67 40.64) (xy 165.1 40.64)
 		)
 		(stroke
 			(width 0)
@@ -10915,7 +11192,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 35.56) (xy 165.1 35.56)
+			(xy 157.48 35.56) (xy 165.1 35.56)
 		)
 		(stroke
 			(width 0)
@@ -11062,6 +11339,16 @@
 			(type default)
 		)
 		(uuid "86613c75-a3af-449f-bcc4-b2c8c8c9a2a8")
+	)
+	(wire
+		(pts
+			(xy 233.68 35.56) (xy 242.57 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86868861-4665-4ba1-b08e-aad3258dee33")
 	)
 	(wire
 		(pts
@@ -11265,16 +11552,6 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 124.46) (xy 179.07 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9a115ef1-fa66-4ed7-ba5a-5bef838090c4")
-	)
-	(wire
-		(pts
 			(xy 86.36 62.23) (xy 97.79 62.23)
 		)
 		(stroke
@@ -11282,6 +11559,16 @@
 			(type default)
 		)
 		(uuid "9b555fd3-0fcb-40f2-a570-4fb97e25d836")
+	)
+	(wire
+		(pts
+			(xy 179.07 119.38) (xy 179.07 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b9e55de-8588-4d52-af9c-055e327d6b95")
 	)
 	(wire
 		(pts
@@ -12155,7 +12442,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 38.1) (xy 157.48 40.64)
+			(xy 153.67 38.1) (xy 153.67 40.64)
 		)
 		(stroke
 			(width 0)
@@ -12222,6 +12509,16 @@
 			(type default)
 		)
 		(uuid "e1361842-3761-4303-837f-100ae8e6d94a")
+	)
+	(wire
+		(pts
+			(xy 219.71 41.91) (xy 228.6 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e13b73ac-61e6-40d7-8b43-61c1c83f9764")
 	)
 	(wire
 		(pts
@@ -12703,6 +13000,16 @@
 		)
 		(uuid "ffd7d02b-ffa7-484a-85d2-941610ade6a5")
 	)
+	(label "BUSY"
+		(at 97.79 44.45 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0529caee-9e5d-45bb-8988-a6eaa8c833c5")
+	)
 	(label "D{slash}C"
 		(at 161.29 33.02 0)
 		(effects
@@ -12863,8 +13170,8 @@
 		)
 		(uuid "3b2cd41f-64b1-4fe7-8076-bb57785589d8")
 	)
-	(label "RST"
-		(at 161.29 35.56 0)
+	(label "RST_BYP"
+		(at 157.48 35.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13083,6 +13390,16 @@
 		)
 		(uuid "84e7f989-ef5f-4483-b8e0-181c6b4cd083")
 	)
+	(label "RST"
+		(at 219.71 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "85da70c8-2d60-4ffe-8f29-9c91fcdee152")
+	)
 	(label "RES"
 		(at 196.85 52.07 0)
 		(effects
@@ -13182,6 +13499,16 @@
 			(justify right bottom)
 		)
 		(uuid "93411656-d747-4729-b07d-36e76d83e958")
+	)
+	(label "RST_OUT"
+		(at 219.71 41.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "935291f7-1937-4ad1-99a4-c876df557ff9")
 	)
 	(label "STK_Y"
 		(at 44.45 59.69 0)
@@ -13363,6 +13690,16 @@
 		)
 		(uuid "d873df79-9cd8-475d-bc6a-0dc86bb1a7cf")
 	)
+	(label "RST_OUT"
+		(at 97.79 41.91 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d99f10c7-43be-42aa-9c69-014f4090f27f")
+	)
 	(label "ENC_A"
 		(at 44.45 46.99 0)
 		(effects
@@ -13412,6 +13749,16 @@
 			(justify left bottom)
 		)
 		(uuid "e4d7148b-5046-4b97-8ec1-0a879d507b58")
+	)
+	(label "RST_BYP"
+		(at 242.57 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e558971a-5245-428b-a24f-c88f08aa3daf")
 	)
 	(label "SD_D2"
 		(at 222.25 104.14 0)
@@ -17807,6 +18154,89 @@
 		)
 	)
 	(symbol
+		(lib_id "Jumper:SolderJumper_3_Bridged12")
+		(at 228.6 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7374bdbf-8d58-47a2-9e84-55982e7316ba")
+		(property "Reference" "JP1"
+			(at 228.6 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_3_Bridged12"
+			(at 228.6 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Bridged12_Pad1.0x1.5mm_NumberLabels"
+			(at 228.6 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
+			(at 228.6 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "970af5aa-6989-49e2-bd00-6ce9805d57a2")
+		)
+		(pin "3"
+			(uuid "11d76feb-a7c8-4ac1-ad97-844b5ad5ab6f")
+		)
+		(pin "1"
+			(uuid "988129fb-32dc-4489-b82b-0f539025e252")
+		)
+		(instances
+			(project "Paper Apps Player"
+				(path "/7488ede1-6098-43dc-a887-11ef9f62e566"
+					(reference "JP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 25.4 62.23 0)
 		(unit 1)
@@ -18148,6 +18578,84 @@
 			(project "Paper Apps Player"
 				(path "/7488ede1-6098-43dc-a887-11ef9f62e566"
 					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+BATT")
+		(at 179.07 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7e462964-d4df-40a8-ade2-ed16948ffb1a")
+		(property "Reference" "#PWR025"
+			(at 179.07 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+VSW"
+			(at 179.07 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 179.07 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+BATT\""
+			(at 179.07 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b6c7cf09-3f20-44e2-aec2-3cd642716ff8")
+		)
+		(instances
+			(project "Paper Apps Player"
+				(path "/7488ede1-6098-43dc-a887-11ef9f62e566"
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -19670,7 +20178,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 157.48 38.1 0)
+		(at 153.67 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19681,7 +20189,7 @@
 		(fields_autoplaced yes)
 		(uuid "acb8afcd-c64a-42e8-9310-400235c09715")
 		(property "Reference" "#PWR058"
-			(at 157.48 41.91 0)
+			(at 153.67 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19692,7 +20200,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 157.48 33.02 0)
+			(at 153.67 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19702,7 +20210,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 157.48 38.1 0)
+			(at 153.67 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19713,7 +20221,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 157.48 38.1 0)
+			(at 153.67 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19724,7 +20232,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 157.48 38.1 0)
+			(at 153.67 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21302,84 +21810,6 @@
 			(project "Paper Apps Player"
 				(path "/7488ede1-6098-43dc-a887-11ef9f62e566"
 					(reference "C4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+BATT")
-		(at 179.07 124.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d9963bd4-b7ef-4a1b-8a2b-b3406361f192")
-		(property "Reference" "#PWR025"
-			(at 179.07 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+VSW"
-			(at 179.07 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 179.07 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 179.07 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 179.07 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d4624550-d5b9-47bd-89b2-0ec3b331a3fc")
-		)
-		(instances
-			(project "Paper Apps Player"
-				(path "/7488ede1-6098-43dc-a887-11ef9f62e566"
-					(reference "#PWR025")
 					(unit 1)
 				)
 			)
