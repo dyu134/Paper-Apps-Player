@@ -22802,7 +22802,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "Paper Apps Player v1.2\n12/26"
+	(gr_text "Paper Apps Player v1.3\n12/26"
 		(at 130 61.75 0)
 		(layer "F.SilkS")
 		(uuid "85b92dc6-c152-4899-91b8-b4e339fa314d")
