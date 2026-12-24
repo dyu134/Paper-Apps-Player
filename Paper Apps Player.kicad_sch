@@ -13489,16 +13489,6 @@
 		)
 		(uuid "84e7f989-ef5f-4483-b8e0-181c6b4cd083")
 	)
-	(label "RST"
-		(at 219.71 35.56 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "85da70c8-2d60-4ffe-8f29-9c91fcdee152")
-	)
 	(label "RES"
 		(at 196.85 52.07 0)
 		(effects
@@ -13648,6 +13638,16 @@
 			(justify left bottom)
 		)
 		(uuid "9fd14660-00ff-4670-aeba-f0913f7d74af")
+	)
+	(label "RES"
+		(at 219.71 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a2bf0425-26cc-4a62-a5c5-5311150de23c")
 	)
 	(label "PVGH"
 		(at 196.85 80.01 0)
@@ -14098,7 +14098,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1M"
+		(property "Value" "10k"
 			(at 242.57 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18018,7 +18018,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "699d2873-c519-40c2-9b04-0586f3288489")
 		(property "Reference" "R16"
 			(at 252.73 77.4699 0)
@@ -18031,7 +18030,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0R47"
+		(property "Value" "3R"
 			(at 252.73 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
